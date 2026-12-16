@@ -207,5 +207,4 @@ resources:
 
 - **Documentation**: [docs.hokus.ai](https://docs.hokus.ai)
 - **GitHub**: [hokusai-data-pipeline](https://github.com/Hokusai-protocol/hokusai-data-pipeline)
-- **Discord**: [Join our community](https://discord.gg/hokusai)
 - **Support**: support@hokusai.io

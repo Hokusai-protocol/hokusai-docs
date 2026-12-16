@@ -695,7 +695,6 @@ Before investing in any model token:
 - [Selling Guide](/guides/selling-tokens) - Step-by-step selling
 
 ### Community
-- [Discord](https://discord.gg/hokusai) - Join discussions
 - [X](https://x.com/usehokusai) - News and updates
 - [GitHub](https://github.com/Hokusai-protocol) - Source code
 

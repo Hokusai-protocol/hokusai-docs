@@ -585,7 +585,6 @@ console.log(`Annualized: ${annualizedReturn}%`);
 
 ## Need Help?
 
-- [Discord](https://discord.gg/hokusai) - Real-time support
 - [Support Team](https://hokus.ai/contact) - Direct assistance
 
 **Good luck with your sale!**

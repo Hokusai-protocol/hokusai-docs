@@ -207,7 +207,6 @@ Price = Initial_Price × (1 + Rate)^Supply
 
 #### Where can I get support?
 - Documentation
-- Community forum
 - Technical support
 - Email support
 - Social channels

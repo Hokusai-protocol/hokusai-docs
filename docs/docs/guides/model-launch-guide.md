@@ -362,7 +362,6 @@ Congratulations! Your model is now live on the Hokusai Protocol. Here's what to 
 ### Getting Help
 
 - [Documentation](https://docs.hokus.ai)
-- [Community Discord](https://discord.gg/hokusai)
 - [Support Email](mailto:support@hokus.ai)
 - [GitHub Issues](https://github.com/hokusai-protocol/issues)
 

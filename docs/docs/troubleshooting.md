@@ -158,8 +158,7 @@ If you can't resolve an issue:
 
 1. Check the [FAQ](faqs.md)
 2. Search [GitHub Issues](https://github.com/hokusai/hokusai-data-pipeline/issues)
-3. Join our [Discord community](https://discord.gg/hokusai)
-4. Contact [Support](https://hokus.ai/contact)
+3. Contact [Support](https://hokus.ai/contact)
 
 When reporting issues, include:
 - Error message

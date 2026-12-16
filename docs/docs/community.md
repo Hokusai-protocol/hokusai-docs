@@ -17,7 +17,6 @@ Welcome to the Hokusai community! This section is currently under development.
 - Community calls
 
 In the meantime, you can:
-- Join our [Discord server](https://discord.gg/hokusai)
 - Follow us on [X](https://x.com/usehokusai)
 - Check out our [GitHub repository](https://github.com/Hokusai-protocol/hokusai-docs)
 
