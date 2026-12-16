@@ -156,4 +156,4 @@ def verify_oracle_attestation(
 - Understand [Governance](/smart-contracts/governance)
 - Learn about [Tokenomics](/tokenomics)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai). 

@@ -165,4 +165,4 @@ function depositFee(
 - Learn about [Smart Contracts](/smart-contracts/overview)
 - Review [Custom Scorers & Sales Metrics](../core-workflows/custom-scorers-and-sales-metrics)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai). 

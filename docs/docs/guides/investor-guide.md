@@ -723,4 +723,4 @@ Good luck, and welcome to the future of AI-backed assets!
 
 ---
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).

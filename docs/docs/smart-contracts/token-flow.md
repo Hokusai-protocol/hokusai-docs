@@ -244,4 +244,4 @@ Selling:
 - **Security Measures**: [Contract Security](/smart-contracts/security)
 - **Governance**: [Token Holder Governance](/smart-contracts/governance)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai). 

@@ -583,6 +583,6 @@ async function monitorPosition(ammAddress, yourAddress) {
 
 - [Community Forum](https://community.hokus.ai) - Ask questions
 - [Discord](https://discord.gg/hokusai) - Real-time support
-- [Support Team](https://hokus.ai/contact-us/) - Direct assistance
+- [Support Team](https://hokus.ai/contact) - Direct assistance
 
 **Good luck with your purchase!**

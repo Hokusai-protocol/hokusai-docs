@@ -668,4 +668,4 @@ def spot_price(reserve: float, supply: float, w: float) -> float:
 - **API Integration**: [API Fee Flow](/tokenomics/api-fee-flow)
 - **Launch Period**: [Seven-Day Bonding Round](/tokenomics/launch-period)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
