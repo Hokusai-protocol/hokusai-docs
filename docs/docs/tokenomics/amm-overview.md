@@ -417,4 +417,4 @@ Yes, to prevent manipulation. Exact limits are set per model and governance-cont
 - **Start Trading**: [Buy Tokens Guide](/guides/buying-tokens)
 - **Technical Deep Dive**: [HokusaiAMM Contract](/smart-contracts/hokusai-amm)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

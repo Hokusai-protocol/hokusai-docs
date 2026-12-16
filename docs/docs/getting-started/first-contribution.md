@@ -271,8 +271,7 @@ python -m src.cli.download_baseline \
 
 If you encounter issues:
 1. Check the detailed logs in `outputs/pipeline.log`
-2. Join our [Community Discord](../community)
-3. Review [FAQs](../faqs)
+2. Review [FAQs](../faqs)
 
 ## Best Practices
 

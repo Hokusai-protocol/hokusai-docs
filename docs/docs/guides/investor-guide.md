@@ -695,8 +695,6 @@ Before investing in any model token:
 - [Selling Guide](/guides/selling-tokens) - Step-by-step selling
 
 ### Community
-- [Discord](https://discord.gg/hokusai) - Join discussions
-- [Forum](https://community.hokus.ai) - Long-form discussions
 - [X](https://x.com/usehokusai) - News and updates
 - [GitHub](https://github.com/Hokusai-protocol) - Source code
 
@@ -723,4 +721,4 @@ Good luck, and welcome to the future of AI-backed assets!
 
 ---
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

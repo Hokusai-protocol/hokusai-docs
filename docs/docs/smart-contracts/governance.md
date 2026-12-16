@@ -119,4 +119,4 @@ Critical updates can be implemented through:
 - Understand [Security Measures](/smart-contracts/security)
 - Learn about [Tokenomics](/tokenomics)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact). 

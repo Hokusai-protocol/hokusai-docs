@@ -818,4 +818,4 @@ Future:
 - **Contract Details**: [HokusaiAMM Contract](/smart-contracts/hokusai-amm)
 - **Investment Guide**: [Investor Guide](/guides/investor-guide)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

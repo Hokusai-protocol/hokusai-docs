@@ -577,4 +577,4 @@ event Sell(address indexed seller, uint256 tokensSold, uint256 usdcReceived);
 - **Math Behind It**: [Bonding Curve Formulas](/tokenomics/bonding-curve)
 - **Contract Details**: [HokusaiAMM Contract](/smart-contracts/hokusai-amm)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

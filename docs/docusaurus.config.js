@@ -152,7 +152,6 @@ module.exports = {
           title: 'Community',
           items: [
             { label: 'GitHub', href: 'https://github.com/Hokusai-protocol' },
-            { label: 'Discord', href: 'https://discord.gg/hokusai' },
             { label: 'X', href: 'https://x.com/usehokusai' },
           ],
         },

@@ -54,7 +54,7 @@ For qualified data suppliers, Hokusai offers comprehensive support services to e
 - Data that can demonstrably improve model performance
 - Commitment to ongoing data contribution
 
-[Contact our team](https://hokus.ai/contact-us/) to discuss your dataset and learn more about our support program.
+[Contact our team](https://hokus.ai/contact) to discuss your dataset and learn more about our support program.
 
 ## Prerequisites
 
@@ -695,4 +695,4 @@ See [Configuration Guide](configuration.md) for complete reference.
 - Review [Reward Mechanisms](tokenomics/rewards.md)
 - Explore [Architecture Overview](core-workflows/architecture.md)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact-us/) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).
