@@ -139,4 +139,4 @@ function calculateReward(
 - Learn about [Token Flow](/smart-contracts/token-flow)
 - Understand [Governance](/smart-contracts/governance)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact). 

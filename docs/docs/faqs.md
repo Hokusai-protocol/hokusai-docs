@@ -232,5 +232,5 @@ Price = Initial_Price × (1 + Rate)^Supply
 - Learn about [Tokenomics](/tokenomics)
 - Understand [Smart Contracts](/smart-contracts/overview)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).
 

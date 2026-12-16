@@ -200,4 +200,4 @@ Common issues and solutions:
 - Understand [Improving Models](/improving-models)
 - Review [Auction Pricing](/auction-pricing)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

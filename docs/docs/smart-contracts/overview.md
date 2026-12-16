@@ -157,4 +157,4 @@ Model usage generates API fees that are split between infrastructure costs and p
 - Review [Security Measures](/smart-contracts/security)
 - Understand [Governance](/smart-contracts/governance)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact). 

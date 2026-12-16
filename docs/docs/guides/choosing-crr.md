@@ -523,4 +523,4 @@ Result: Falls below $0.08, need more reserve or higher CRR
 - [Launch Your Model](/guides/model-launch-guide)
 - [Read AMM Overview](/tokenomics/amm-overview)
 
-For questions about CRR selection for your specific model, reach out to our [Support Team](https://hokus.ai/contact) or discuss in the [Community Forum](https://community.hokus.ai).
+For questions about CRR selection for your specific model, reach out to our [Support Team](https://hokus.ai/contact).

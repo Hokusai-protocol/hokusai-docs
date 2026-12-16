@@ -296,4 +296,4 @@ except RateLimitError as e:
 - Understand [Creating Models](/creating-models)
 - Review [Improving Models](/improving-models)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

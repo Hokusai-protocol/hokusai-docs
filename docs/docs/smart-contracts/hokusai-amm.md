@@ -734,4 +734,4 @@ describe("HokusaiAMM", function() {
 - [Buy Tokens Guide](/guides/buying-tokens) - Step-by-step buying
 - [Sell Tokens Guide](/guides/selling-tokens) - Step-by-step selling
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

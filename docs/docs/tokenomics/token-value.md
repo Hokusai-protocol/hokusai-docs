@@ -114,4 +114,4 @@ Models with lower infrastructure costs (governance-optimized accrual rate) provi
 - Understand [API Fee Flow](/tokenomics/api-fee-flow)
 - Learn about [DeltaOne Calculations](/tokenomics/deltaone-calculations)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai). 
+For additional support, contact our [Support Team](https://hokus.ai/contact). 

@@ -450,4 +450,4 @@ All privacy operations are logged:
 - [Architecture Overview](core-workflows/architecture.md) - System design
 - [Configuration Guide](configuration.md) - Detailed configuration
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

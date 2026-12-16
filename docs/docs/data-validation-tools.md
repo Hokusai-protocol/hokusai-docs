@@ -398,4 +398,4 @@ VALIDATION_TIMEOUT=300
 - [Configuration Guide](configuration.md) - Full configuration reference
 - [Architecture Overview](core-workflows/architecture.md) - System design details
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).

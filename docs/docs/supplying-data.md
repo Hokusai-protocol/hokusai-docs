@@ -695,4 +695,4 @@ See [Configuration Guide](configuration.md) for complete reference.
 - Review [Reward Mechanisms](tokenomics/rewards.md)
 - Explore [Architecture Overview](core-workflows/architecture.md)
 
-For additional support, contact our [Support Team](https://hokus.ai/contact) or join our [Community Forum](https://community.hokus.ai).
+For additional support, contact our [Support Team](https://hokus.ai/contact).
