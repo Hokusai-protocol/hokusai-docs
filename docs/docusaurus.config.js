@@ -44,12 +44,21 @@ module.exports = {
     [
       '@docusaurus/plugin-client-redirects',
       {
-        // Preserve indexed legacy licensing routes after the underlying docs were removed.
         redirects: [
           {
             from: ['/licensing/proprietary', '/licensing/open-source'],
             to: '/licensing/overview',
           },
+          // GitHub Pages serves canonical docs from .html files and needs a
+          // directory index for each indexed URL that ends in a slash.
+          ...[
+            '/troubleshooting',
+            '/tokenomics/deltaone-calculations',
+            '/key-concepts',
+            '/api-reference',
+            '/governance',
+            '/intro',
+          ].map((route) => ({ from: `${route}/`, to: route })),
         ],
       },
     ],
